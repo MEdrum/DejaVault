@@ -102,9 +102,7 @@ Expected response:
 ```json
 {
   "status": "healthy",
-  "service": "dejavault",
-  "git_repo": "/data/memory",
-  "chroma_connected": true
+  "service": "dejavault"
 }
 ```
 
@@ -150,7 +148,7 @@ That's it — the service is up and usable. See [Usage](#usage) for all endpoint
 GET /health
 ```
 
-Returns service status and connectivity.
+Returns the service status and name.
 
 #### Search Memory
 

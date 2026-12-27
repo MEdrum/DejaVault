@@ -21,7 +21,7 @@ Findings from a code review of DejaVault. Items are grouped into **Issues & Fixe
 | 26  | Config      | Empty `chroma_data/` dir in repo                  | Unused local folder confuses; ChromaDB runs in its own container. Remove or gitignore.                                                  |
 | 29  | Hygiene     | No healthchecks in compose                        | Add `healthcheck:` for both containers so orchestration can detect failures.                                                            |
 | 30  | Hygiene     | `read_only: false` rootfs                         | Could be `read_only: true` (only `/data` and tmpfs need writes) — better security.                                                      |
-| 31  | Docs        | README health example wrong                       | Shows `git_repo`/`chroma_connected` in `/health` response, but `main.py` returns only `status`/`service`.                               |
+| 31  | Docs        | README health example wrong                       | Resolved. The README now shows only `status` and `service` for `/health`.                                                               |
 | 32  | Docs        | `search_type` not documented as enum              | Document valid values and default in README/OpenAPI.                                                                                    |
 
 ## Future Features
